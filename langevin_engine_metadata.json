@@ -1,0 +1,51 @@
+{
+  "simulation": "Langevin Engine \u2014 Unified Multi-Substrate",
+  "equation": "dx = \u2212\u2207U(x)dt + \u221a(2D)dW",
+  "diagnostic": "R(s) = \u0394U/D",
+  "author": "Finch Behnett / FAESR",
+  "timestamp": "2026-03-13T00:28:53.785454+00:00",
+  "substrates": {
+    "1_materials": "AEGIS \u2014 radiation-driven strengthening of layered composites",
+    "2_neural": "Consciousness \u2014 sleep-wake plasticity and quantum coherence",
+    "3_ai": "Transformers \u2014 context interference and verification necessity"
+  },
+  "thesis": "The physics never change. The application does.",
+  "key_results": {
+    "aegis": "Material strengthens 2.2x",
+    "neural": "R(s) drops toward critical during sleep; coherence rises",
+    "ai": "7B+CEC (100%) > 700B bare (73%)"
+  },
+  "correspondence_table": {
+    "crosslink_density": [
+      "synaptic_strength",
+      "attention_weight"
+    ],
+    "volatile_fraction": [
+      "neurotransmitter_pool",
+      "token_budget"
+    ],
+    "metal_content": [
+      "quantum_coherence",
+      "verification_state"
+    ],
+    "radiation_dose": [
+      "sensory_drive",
+      "input_sequence"
+    ],
+    "temperature": [
+      "metabolic_baseline",
+      "inference_temperature"
+    ],
+    "hardness": [
+      "plasticity",
+      "accuracy"
+    ]
+  },
+  "license": "CC BY 4.0",
+  "repository": "github.com/moosefinch",
+  "individual_sims": [
+    "aegis_sim.py",
+    "neuro_dial.py",
+    "ai_scaling_dial.py"
+  ]
+}

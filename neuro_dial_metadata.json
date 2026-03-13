@@ -1,0 +1,47 @@
+{
+  "simulation": "Neural Langevin Dial \u2014 Consciousness, Plasticity, Dreaming",
+  "framework": "Langevin's Dial (R(s) = \u0394U/D) \u2014 identical engine to AEGIS",
+  "author": "Finch Behnett / FAESR",
+  "timestamp": "2026-03-13T00:18:08.600516+00:00",
+  "modes_simulated": [
+    "waking",
+    "dreaming",
+    "insight",
+    "cycle",
+    "pharma_psychedelic",
+    "pharma_anxiolytic",
+    "pharma_stimulant",
+    "pharma_anesthetic"
+  ],
+  "predictions": {
+    "P1_waking_sleep_transition": "R(s) in DMN approaches 1 during sleep, measurable as increased BOLD variance",
+    "P2_dreaming_plasticity": "Novel synaptic configurations form during dreaming (R\u22481) that cannot form during waking (R>>1)",
+    "P3_insight_signature": "Insight = Kramers escape event, measurable as gamma phase reset preceded by theta buildup",
+    "P4_quantum_threshold": "Classical sim reproduces C. elegans but not Drosophila learning; threshold correlates with quantum coherence emergence",
+    "P5_pharmacological_control": "Psychedelics decrease R (more exploration), anxiolytics decrease R (lower barriers), stimulants maintain R, anesthesia R>>1",
+    "P6_efficiency_gap": "No classical sim above complexity threshold matches biological learning-per-watt"
+  },
+  "falsification_criteria": {
+    "P1": "If R(s) does not approach 1 during sleep onset in the model, or if BOLD variance does not increase, prediction fails",
+    "P2": "If dreaming produces identical synaptic patterns to waking, prediction fails",
+    "P3": "If insight moments show no gamma/theta signature, prediction fails",
+    "P4": "If classical Drosophila sim reproduces all biological learning, prediction fails",
+    "P5": "If pharmacological agents produce R(s) shifts opposite to predicted direction, prediction fails",
+    "P6": "If classical sim matches biological learning efficiency above threshold, prediction fails"
+  },
+  "aegis_correspondence": {
+    "tholin_crust": "sensory_cortex",
+    "organic_intermediate": "association_cortex",
+    "volatile_ice": "default_mode_network",
+    "crosslink_density": "synaptic_strength",
+    "volatile_fraction": "neurotransmitter_pool",
+    "metal_content": "quantum_coherence",
+    "radiation_dose": "sensory_drive",
+    "temperature": "metabolic_baseline",
+    "UV_flux": "sensory_input",
+    "proton_bombardment": "prediction_error",
+    "cosmic_rays": "quantum_noise"
+  },
+  "license": "CC BY 4.0",
+  "repository": "github.com/moosefinch"
+}

@@ -1,0 +1,43 @@
+{
+  "simulation": "AI Scaling Dial \u2014 Context Window Interference & Verification Necessity",
+  "framework": "Langevin's Dial (R(s) = \u0394U/D) \u2014 identical engine to AEGIS and Neural Dial",
+  "author": "Finch Behnett / FAESR",
+  "timestamp": "2026-03-13T00:25:21.102695+00:00",
+  "critical_lengths": {
+    "7B": "2000 tokens",
+    "70B": "6325 tokens",
+    "700B": "20000 tokens"
+  },
+  "predictions": {
+    "P1_interference_onset": "Accuracy drops below 70% at L_c \u221d \u221aN (parameter count). 7B: ~2000 tokens, 70B: ~6000, 700B: ~18000",
+    "P2_semantic_similarity": "Same-entity sequential updates degrade accuracy faster than diverse-entity updates",
+    "P3_verification_necessity": "CEC pipeline restores accuracy to >95% even beyond L_c",
+    "P4_temperature_optimum": "Optimal temperature for factual updates is higher than for generation (~1.0 vs ~0.7)",
+    "P5_model_not_system": "7B+CEC outperforms 700B bare on sequential update tasks",
+    "P6_scaling_trap": "Longer context with more filler produces WORSE accuracy on updates (more interference sources)"
+  },
+  "falsification_criteria": {
+    "P1": "If accuracy does not degrade with sequential updates, or if L_c scales linearly with N, prediction fails",
+    "P2": "If same-entity updates degrade at same rate as diverse-entity updates, prediction fails",
+    "P3": "If CEC pipeline does not restore accuracy above 90%, prediction fails",
+    "P4": "If optimal update temperature equals or is lower than generation temperature, prediction fails",
+    "P5": "If 700B bare outperforms 7B+CEC on sequential updates, prediction fails",
+    "P6": "If adding context always improves accuracy regardless of content, prediction fails"
+  },
+  "testable_with": [
+    "Any transformer LLM (GPT-4, Claude, Grok, Llama, etc.)",
+    "Sequential fact-update benchmark (trivially constructible)",
+    "Temperature sweep on factual recall after updates",
+    "Comparison of RAG+verification vs larger model on update tasks"
+  ],
+  "connection_to_aegis_and_neural": {
+    "attention_weight": "crosslink_density / synaptic_strength",
+    "token_budget": "volatile_fraction / neurotransmitter_pool",
+    "verification_state": "metal_content / quantum_coherence",
+    "input_sequence": "radiation_dose / sensory_drive",
+    "inference_temperature": "temperature / metabolic_baseline",
+    "accuracy": "hardness / plasticity"
+  },
+  "license": "CC BY 4.0",
+  "repository": "github.com/moosefinch"
+}
